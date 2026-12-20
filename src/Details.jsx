@@ -15,6 +15,7 @@ import npm from "./assets/techstack/npm.png";
 import postman from "./assets/techstack/postman.png";
 import figma from "./assets/techstack/figma.png";
 import fedorCharacter from "./assets/projects/fedor-character.png";
+import aws from "./assets/techstack/aws.svg";
 
 export const socialMediaUrl = {
   linkedin: "https://www.linkedin.com/",
