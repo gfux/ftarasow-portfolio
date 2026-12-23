@@ -15,6 +15,7 @@ import npm from "./assets/techstack/npm.png";
 import postman from "./assets/techstack/postman.png";
 import figma from "./assets/techstack/figma.png";
 import fedorCharacter from "./assets/projects/fedor-character.png";
+import aws from "./assets/techstack/aws.svg";
 
 export const socialMediaUrl = {
   linkedin: "https://www.linkedin.com/",
@@ -79,7 +80,7 @@ export const techStackDetails = {
   postgresql: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
   docker: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
   nextjs: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg",
-  aws: "https://fastly.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+  aws: aws,
 };
 
 export const logos = {
